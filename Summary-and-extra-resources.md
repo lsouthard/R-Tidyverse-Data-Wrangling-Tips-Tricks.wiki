@@ -6,5 +6,5 @@
 * `?help` - type in `?` + the function you have questions about to get a help window. I suggest starting with a function you understand well to get used to the syntax of the help documentation. 
 
 # Resources:
-[Missing data](https://sebastiansauer.github.io/sum-isna/)
-[Data manipulation](https://mgimond.github.io/ES218/Week03b.html#introduction)
+* [Missing data](https://sebastiansauer.github.io/sum-isna/)
+* [Data manipulation](https://mgimond.github.io/ES218/Week03b.html#introduction)
